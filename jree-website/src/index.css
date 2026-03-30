@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Raleway:ital,wght@0,300;0,400;0,600;0,700;1,300&display=swap');
+
+:root {
+  --gold: #C9982A;
+  --gold-light: #F0C040;
+  --gold-dark: #8B6914;
+  --red: #CC1C1C;
+  --black: #0A0A0A;
+  --dark: #111111;
+  --dark-2: #1A1A1A;
+  --white: #F5F0E8;
+  --white-dim: rgba(245, 240, 232, 0.75);
+  --border: rgba(201, 152, 42, 0.3);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Raleway', sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
+h1, h2, h3, h4 { font-family: 'Cinzel', serif; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: 'Raleway', sans-serif; }
+img { max-width: 100%; }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dark); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+.section-title { font-family: 'Cinzel', serif; font-size: clamp(1.6rem, 4vw, 2.4rem); font-weight: 900; color: var(--gold-light); text-align: center; margin-bottom: 0.5rem; letter-spacing: 2px; }
+.section-subtitle { text-align: center; color: var(--white-dim); font-size: 1rem; font-weight: 300; letter-spacing: 1px; margin-bottom: 3rem; }
+.gold-line { display: block; width: 80px; height: 3px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 1rem auto 2rem; }
+
+.btn-primary { display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold-dark)); color: var(--black); font-family: 'Cinzel', serif; font-weight: 700; font-size: 0.85rem; letter-spacing: 2px; padding: 14px 32px; border: none; clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%); transition: all 0.3s ease; text-transform: uppercase; }
+.btn-primary:hover { background: linear-gradient(135deg, var(--gold-light), var(--gold)); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,152,42,0.4); }
+
+.btn-secondary { display: inline-block; background: transparent; color: var(--gold-light); font-family: 'Cinzel', serif; font-weight: 700; font-size: 0.85rem; letter-spacing: 2px; padding: 13px 31px; border: 1.5px solid var(--gold); clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%); transition: all 0.3s ease; text-transform: uppercase; }
+.btn-secondary:hover { background: rgba(201,152,42,0.15); border-color: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,152,42,0.2); }
+
+section { padding: 80px 0; }
+.container { max-width: 1160px; margin: 0 auto; padding: 0 24px; }
+
+@media (max-width: 768px) { section { padding: 60px 0; } }
